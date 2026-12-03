@@ -72,6 +72,6 @@
 <br>
 
 <!-- DYNAMIC:START -->
-**Last update:** 2026-12-01 23:53 UTC  
+**Last update:** 2026-12-03 05:01 UTC  
 > Auto-refresh: stats embeds & shields cache likely updated.
 <!-- DYNAMIC:END -->
